@@ -14,7 +14,7 @@ AI 正在改变我们的工作方式，而海外支付不应该成为使用 AI �
 
 **KJCARD 是一个提供 Visa / Mastercard 虚拟预付卡及 USD 钱包服务的平台，支持加密货币充值，为 AI 工具订阅、API 消费和海外线上付款提供更多选择。**
 
-👉 **[立即注册 KJCARD 虚拟卡](https://kjcard.com/new-account?referral_code=0106667463680120565343)**
+👉 **[立即注册 KJCARD 虚拟卡](https://kjcard.com/new-account?referral_code=134785646900764566)**
 
 ---
 
@@ -132,7 +132,7 @@ KJCARD 面向海外线上消费及数字服务支付场景，提供灵活的虚�
 
 建议首次使用时按需小额充值，并提前确认目标平台是否接受对应的虚拟预付卡。
 
-👉 **[立即注册 KJCARD](https://kjcard.com/new-account?referral_code=0106667463680120565343)**
+👉 **[立即注册 KJCARD](https://kjcard.com/new-account?referral_code=134785646900764566)**
 
 官方网站：https://kjcard.com/
 
@@ -161,5 +161,5 @@ KJCARD 面向海外线上消费及数字服务支付场景，提供灵活的虚�
 
 **3 USD 标准开卡费｜0 月费｜无需保证金｜按需充值**
 
-🚀 **[立即注册 KJCARD，开启 AI 时代的数字支付体验](https://kjcard.com/new-account?referral_code=0106667463680120565343)**
+🚀 **[立即注册 KJCARD，开启 AI 时代的数字支付体验](https://kjcard.com/new-account?referral_code=134785646900764566)**
 
